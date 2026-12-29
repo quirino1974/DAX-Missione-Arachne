@@ -1,0 +1,585 @@
+keys,en
+APP_NAME,Dax
+MENU_PLAY,Play
+MENU_SETTINGS,Settings
+MENU_EXIT,Exit
+MENU_TAGLINE,First-person shooter
+MENU_VIOLENCE_NOTICE,Contains stylised violence against enemies.
+SETTINGS_TITLE,Settings
+SETTINGS_SOUND,Sound
+SETTINGS_VIBRATION,Vibration
+SETTINGS_LANGUAGE_NOTE,Game language: English.
+SETTINGS_BACK,Back
+INTRO_TEXT,"Zogred Mine, on the high plateau of the Zogred massif, in the Karaksu range of central Asia. Today. Behind the rock of Gallery 9 lies an underground base that is on no map, sealed in July 1992 after an accident. For more than thirty years nobody opened it. Then an expedition digging at the face broke through by mistake, and the breach is open again. A gas came out, then spiders. Two of the mine's men, who had gone through with the expedition, came back up talking of aggressive spiders and things that should not be alive. One of them has not spoken since.
+
+THE COMPANY, which owns the mine, had sent its scientific group, MDSC LAB, down in a convoy with their instruments. The world knows nothing of this expedition. Contact was lost days ago. Nobody else has come back up.
+
+Someone has to go down and find out what is happening to the people in Zogred Mine, and perhaps save lives.
+
+That someone is DAX: code name, former special forces colonel, now a mercenary. He does not go alone. REX, an American DogBot Series 999 combat droid, walks at his side. MOSCHITO, an American FlyBot 1200 armed flying drone, scouts ahead and watches his back.
+
+Go down. Find out what the base is. Find the team. Come back up."
+INTRO_SKIP,Skip
+HUD_HEALTH,HEALTH
+HUD_AMMO,AMMO
+HUD_BATTERY,TORCH
+HUD_SCORE,SCORE
+HUD_FIRE,FIRE
+HUD_RELOAD,RELOAD
+HUD_TORCH,TORCH
+HUD_WEAPON,WEAPON
+END_WON_TITLE,MISSION COMPLETE
+END_LOST_TITLE,YOU ARE DEAD
+END_WON_SUB,You made it back to the surface.
+END_LOST_SUB,The dark claimed Dax.
+END_SCORE,SCORE: %1$d
+END_RETRY,Retry
+END_MENU,Menu
+EV_CLUE,Clue found
+EV_DOOR,A stone door opens
+EV_BATTERY_LOW,Torch battery low
+EV_NO_AMMO,Out of ammo
+EV_AMMO,Ammo picked up
+EV_HEALTH,Medkit used
+EV_BATTERY,Battery replaced
+EV_COLLAPSE,A rockfall shakes the tunnel
+EV_PASSAGE,A passage opens toward the sealed base
+EV_WEAPON_NOW,Weapon: %1$s
+EV_PISTOL,Pistol
+EV_RIFLE,Rifle
+HUD_DIARY,DIARY
+HUD_FILTER,FILTER
+MASK_FILTER_LOW,Filter almost spent: replace it
+MASK_GAS_WARNING,Gas in the air: keep your mask on
+EV_CLUE_NOTE,New clue in the diary
+EV_RECORDING,Recording started
+EV_EXPLOSION,An explosion shakes the mine
+EV_GAS,The substance spreads through the air
+EV_FILTER_LOW,Mask filter almost spent
+DIARY_TITLE,DIARY
+DIARY_EMPTY,"No clues collected yet. Look for tablets, phones, notebooks and signs along the way down."
+DIARY_SELECT,Pick an entry from the list.
+DIARY_CLOSE,Close
+DIARY_RECORDING_TITLE,Convoy recording
+REC_TITLE,ON-BOARD RECORDING
+REC_SKIP,Skip
+REC_NOISE,VHS NOISE
+REC_SIGNAL,SIGNAL DISTURBED
+REC_1,Day seven. Two days ago we broke through the rock.
+REC_2,"A gas came out. Headaches, then visions."
+REC_3,"Then spiders crawled from the hole. Small, and fast."
+REC_4,They bite. One of us has changed.
+REC_5,Do not come down here.
+REC_6,Seal the gallery. Get out.
+MENU_ABOUT,About
+ABOUT_TITLE,About
+ABOUT_TEXT,"Dax is a work of fiction. Characters, places and creatures are invented."
+ABOUT_CREDIT,"All 3D models, textures, music and sound effects were made for this game. Images were created with Google Gemini as a base."
+ABOUT_CREDIT_MODELS,"Godot engine, MIT licence. Fonts: Saira Stencil One and Liberation Sans, SIL Open Font License. Voices: Piper voice models (joe CC0, john and kristin public domain)."
+ABOUT_BACK,Back
+CLUE_01_TITLE,Mine notice at the entrance
+CLUE_01_TEXT,"ZOGRED MINING - RESTRICTED ACCESS. Authorised badge holders only. Below level 3: filter mask mandatory, radio always on, never alone. Gallery 9 closed by order of management until further notice. Fixed gas detector out of service."
+CLUE_02_TITLE,Foreman's tablet
+CLUE_02_TEXT,"Gallery 9, day five. This morning the MDSC LAB team dug at the face and the rock gave way: behind it a wall of old concrete, cracked, with a gas seeping out. Two of my men went through with them to look. They came back white and shaking: spiders the size of cats, and not afraid of us. One of them, the carpenter, has not spoken since. Management says nobody else goes in."
+CLUE_03_TITLE,Internal e-mail on the technician's laptop
+CLUE_03_TEXT,From: Operations management. To: MDSC LAB team leader. Subject: Gallery 9. Recover instruments and samples only. Do not open the sealed containers inside the base and do not log their contents. Keep the matter discreet. Delete this e-mail after reading.
+CLUE_04_TITLE,Lockout tag on the elevator
+CLUE_04_TEXT,OUT OF SERVICE - LOCKOUT/TAGOUT. Generator shut down on the night of the convoy's last transmission. Hoist power disconnected. Restart needs the service card at the generator panel. Do not trust the shaft lights.
+CLUE_05_TITLE,Abandoned smartphone
+CLUE_05_TEXT,"Locked screen, message preview: ""I'm past gallery 9, I heard something in the walls."" 21:14 ""The technician has stopped answering."" 21:31 ""Going back up, leaving my backpack."" 21:36 Battery at 3%. No message was sent (no coverage)."
+CLUE_06_TITLE,MDSC LAB geologist's notebook
+CLUE_06_TEXT,"Day 5, evening. Beyond gallery 9 the rock is damp and warm, with a dark film spreading from a fracture (photo 14 pasted here). A green liquid seeps from old pipes in the concrete. Sample taken, label G-07. Day 6: the film was wider, photo 15. pH readings off scale. I stopped touching the walls without gloves."
+CLUE_07_TITLE,MDSC LAB convoy manifest
+CLUE_07_TEXT,"MDSC LAB convoy, digital manifest, updated on day 6. Vehicle 1: laboratory, tool cases and spare mask filters. Container 2: sealed BIOHAZARD container, 40 kg, samples taken from the base, contents not recorded by management order. Vehicle 3: charges for the emergency closure of the tunnel. Orange drums: the Company's own processing waste. Signed: loading operator."
+CLUE_08_TITLE,"Transcribed voice memo, day 5"
+CLUE_08_TEXT,"Automatic transcript, poor quality. ""Day 5, night. The carpenter, one of the two who went through the breach this morning, didn't come to the canteen. I found him standing in front of the wall, forehead against the rock. He didn't answer me. His hands... are bigger than before. Skin in patches."" End of recording, 00:48."
+CLUE_09_TITLE,Radio: last transmission log
+CLUE_09_TEXT,"LOG day 7, 03:12. Surface: ""Convoy, this is surface, respond."" Static. Convoy: ""Don't send anyone. I repeat, don't send anyone. Close the shaft."" 03:13 End of transmission. No answer to later calls."
+CLUE_10_TITLE,Mask instructions
+CLUE_10_TEXT,"MASKS. A filter lasts about ten minutes in contaminated air. Replace it when the indicator turns red. Check the seal before every descent. Without a mask, do not breathe. If you taste something sweet, it is already too late."
+CLUE_11_TITLE,USB drive: unsent message
+CLUE_11_TEXT,"Text file saved on the drive, never sent. ""Love, I'm writing by my lamp light to save the battery. I promise I'll come back. Down here the noises sound like voices, and the voices answer to our names. If I can't make it up, remember me as I was."""
+CLUE_12_TITLE,Badge and photocopied sheet
+CLUE_12_TEXT,"Full-access badge, MDSC LAB. Attached photocopy of a sheet found in the base, header in Cyrillic. Project: experimental substance on a mineral matrix, phase two. Site: deepest level, isolated and remote. Effects observed in rats: growth, aggression, fur alteration. Effects on staff: to be determined."
+UI_PICKUP,Pick up
+UI_USE,Use
+UI_MASK,MASK
+UI_ON,ON
+UI_OFF,OFF
+UI_PAUSE,PAUSE
+UI_RESUME,Resume
+UI_CLUES,CLUES %1$d/%2$d
+MSG_AMMO,Ammo +%d
+MSG_MEDKIT,Medkit: health restored
+MSG_BATTERY,Torch battery recharged
+MSG_FILTER,Mask filter replaced
+MSG_BADGE,Access card found
+MSG_GEN_NEED,The generator is off. You need the access card to start it.
+MSG_GEN_ON,The generator roars: the station powers up.
+MSG_LEVER_NOPOWER,The lever does not respond: no power
+MSG_CAGE_COMING,The lift is coming...
+MSG_CAGE_READY,The lift is here: step in and press USE
+MSG_GOING_DOWN,Going down
+MSG_STAIRS_BLOCKED,The service stairs have collapsed
+MSG_END,You have reached the convoy.
+MSG_FILTER_ON,Filter: active
+LBL_GENERATOR,Start generator
+LBL_LEVER,Lever
+LBL_CLUE,Read
+LBL_DEPTH,DEPTH %d m
+MSG_REC_FOUND,Digital recorder: press USE to listen.
+LBL_RECORDER,Recorder
+MSG_REC_NOISES,Something is moving in the walls...
+MSG_REC_DONE,Recording finished. Stay alert.
+MSG_BARREL,Shoot the explosive drum next to the wall: from a distance it may reopen the way!
+MSG_SEALED,"The way to the base was sealed on purpose, with a controlled rockfall and concrete. Someone wanted to keep something inside. But the explosive drum next to it could reopen it..."
+MSG_DRONE_BEHIND,Moschito: thermal scan... there is something alive behind the wall. One large stationary signal.
+MSG_DRONE_SPIDERS,Moschito: life forms approaching. Small mutated arthropods: hostile and fast.
+MSG_EXPLOSION,The blast has opened a gap in the wall!
+MSG_STAGE_B_END,The way into the base is open.
+MSG_ENTER_MINE,Enter the mine
+MSG_RESCUE_CAMP,Rescue camp. Take ammo and a battery from the crates.
+MSG_DRONE_HELLO,Moschito: the mission is to enter the mine and find the MDSC LAB team: no contact for days.
+MSG_DRONE_RECON,Moschito: start with a sweep of the parked vehicles. Vehicles and crates may hide clues.
+MSG_DRONE_MINE,Moschito: stale air and falling temperature. No life forms for now. Stay close.
+MSG_DRONE_EX,Moschito: human signal at the end of the hall... but the vital signs are not those of a man.
+MSG_DRONE_ENERGY,Moschito: the console detected an unknown form of energy ahead. It matches no known signal.
+MSG_DRONE_CONSOLE,Moschito: there is a computing station at the end of the hall. Worth consulting.
+MSG_DRONE_NOPOWER,Moschito: no power. The generator nearby is off: start it first.
+MSG_DRONE_TRACER,Moschito: tracer and laser pointer acquired. Use the TRACE button to toggle.
+LBL_BUNKER_OPEN,Open the gate
+MSG_BUNKER_OPEN,The gate slides open with a groan of iron: beyond it is a dark empty vestibule.
+MSG_DRONE_LENIN,Moschito: I read Cyrillic lettering: EXPERIMENTAL BASE «LENIN»... Probably a Russian base operating under cover. We have no information on this installation.
+MSG_DRONE_SMOKE,Moschito: the green smoke seeping out is the toxic substance that mutated the animals of the base. It also gave the expedition headaches and visions. Do not breathe it.
+MSG_TRACER_LOCKED,Tracer and laser pointer not acquired yet: find the access card.
+LBL_BUNKER_PANEL,Use the panel
+MSG_BUNKER_USE_PANEL,The gate will not budge: use the code panel on the wall.
+MSG_DRONE_CODE,"Moschito: the panel wants a four-digit code. Try the year of birth of the man the base is named after: 1870."
+LBL_KEYPAD_TITLE,ACCESS CODE
+LBL_KEYPAD_NO,ACCESS DENIED
+HUD_TOXIC,AIR TOXICITY
+MSG_DRONE_TOX_UP,Moschito: warning! Air toxicity is rising. Do not stay here long.
+LBL_LAB_SWITCH,Turn on the lights
+MSG_LAB_LIGHTS,The neon tubes flicker on one after another.
+LBL_SIDE_DOOR,Open the door
+MSG_LAB_DOOR_JAMMED,The door is jammed from the other side.
+CLUE_13_TITLE,File 1: facility report
+CLUE_13_TEXT,Confidential report: the Lenin Experimental Base is a Russian facility built deep under the mountain in 1970 and active until July 1992 for military experiments in genetics and nuclear research. In its last years the funding passed to a command that appears in no register.
+CLUE_14_TITLE,File 2: genetic programme
+CLUE_14_TEXT,The genetic programme continues in sector B. Samples treated with the green substance show abnormal growth and aggression. Three cages were opened by mistake: the animals got out into the tunnels. Do not go down without a filter. All experiment data is kept in the Data Center.
+CLUE_15_TITLE,File 3: reactor and storage
+CLUE_15_TEXT,The experimental reactor and the sealed storage are on level minus three. Cooling is unstable and the storage register does not add up: two containers are missing.
+CLUE_16_TITLE,File 4: closure order
+CLUE_16_TEXT,"Closure order, July 1992, after the incident: civilian staff leave the base within 48 hours, the main tunnel will be sealed with a controlled rockfall. The laboratory sector is sealed. Documents and samples are to be destroyed, the data stay in the Data Center. No communication outside. Whoever finds these papers must not speak of them."
+MSG_LAB_NO_POWER,No power: the generator at the far end of the room must be started.
+MSG_LAB_GEN_ON,The generator roars: the base is powered and the racks come alive.
+LBL_KEYCARD,Take the electronic key
+MSG_KEYCARD,You picked up an electronic key marked 'HALL 2'.
+MSG_LAB_DOOR_NOKEY,The door has a card reader: you need an electronic key.
+MSG_LAB_DOOR_NOPOWER,"You have the key, but the reader is dead: there is no power."
+MSG_LAB_DOOR_OPEN,The reader turns green: the door opens.
+MSG_DRONE_LIGHTS,"Moschito: room 1 is dark. The lights come from the generator at the far left, near the racks: start it from the panel with the red button."
+MSG_DRONE_GEN,"Moschito: the switch is not enough, the grid is cut. The generator panel is at the far left, next to the racks."
+MSG_DRONE_KEY,Moschito: the far door needs an electronic card. Something is taped under the table between the lockers.
+EV_SHOTGUN,Shotgun
+HUD_RUBLES,RUBLES
+MSG_SHOTGUN_FOUND,You found a pump-action shotgun with six shells: devastating at close range. Use WEAPON to select it.
+MSG_WALLET_FOUND,A wallet with 15 rubles: enough for a few cans from the machines.
+LBL_BUY_COLA,Buy a can of soda (3 rubles)
+LBL_BUY_COFFEE,Buy a canned coffee (3 rubles)
+LBL_BUY_SNACK,Buy a snack (2 rubles)
+MSG_VENDING_OFF,The machine is off: there is no power.
+MSG_NO_RUBLES,You do not have enough rubles.
+MSG_BOUGHT_COLA,Can of soda: +12 health.
+MSG_BOUGHT_COFFEE,Canned coffee: the torch recharges a little.
+MSG_BOUGHT_SNACK,Snack: +8 health.
+MSG_DRONE_SCOUT_GO,Moschito: I am going ahead to check the room. Stay behind the door.
+MSG_DRONE_SCOUT_AIR,"Moschito: stale air, traces of the green substance: low toxicity, but rising toward the far end. No life forms."
+MSG_DRONE_SCOUT_RISKS,"Moschito: risks found: total darkness and no power, exposed cables on the ceiling near the generator (shock hazard), no traps. You can come in with your mask on."
+MSG_DOOR_LOCKED2,The door is locked.
+MSG_DOUBLE_FOUND,You found a double-barrelled shotgun: it uses the same shells as the pump-action.
+MSG_OFFICEKEY,You picked up the electronic key to the administrative offices.
+MSG_OFFICE_NOKEY,Offices door: an electronic key is required. Try the cloakroom.
+MSG_OFFICE_OPEN,The reader turns green: the offices door opens.
+EV_DOUBLE,Double-barrelled shotgun
+EV_M60,M60 machine gun
+LBL_VENT_CONSOLE,Ventilation console
+MSG_VENT_NORMAL,"Ventilation NORMAL: the ducts vent fumes into the gallery. Some vents smoke; the ones with the grille torn off are quiet."
+MSG_VENT_PURGE,"Ventilation PURGE: the fans run at full power. The smoke is gone and the gallery air is clean."
+MSG_VENT_OFF,"Ventilation SHUT DOWN: the smoke thickens, the gallery air turns toxic, and something is moving in the open ducts."
+EV_FLAMETHROWER,Flamethrower
+MSG_FLAME_FOUND,"You found a flamethrower with a fuel tank. Hold fire to burn. Fuel drums refill it."
+MSG_FUEL_FOUND,Fuel: +%d.
+MSG_M60_FOUND,"You found an M60 belt-fed machine gun with a full belt. Hold fire to shoot in bursts. Spare belts are in the ammo crates."
+MSG_BELT_FOUND,Machine gun belt: +%d rounds.
+EV_DAGGER,Dagger
+MSG_DAGGER_FOUND,"You found a combat dagger: press WEAPON to wield it. Short range, silent."
+LBL_COMPUTER,Use the computer
+CLUE_17_TITLE,"File: budget of the «Lenin» Centre, last three years"
+CLUE_17_TEXT,"Annual allocation from the Directorate: 48 million rubles three years before the closure, 31 the year after, 12 in the last. Breakdown: reactor and weapons 41%, genetics 33%, 'psychological programme' 18%, security 8%. Director's note: since funding collapsed the Centre survives on reserved funds of the Command. Every item is classified 'absolute secret'."
+CLUE_18_TITLE,File: eugenics and mass-control programme
+CLUE_18_TEXT,"Sector B: genetic selection and correction on volunteers and on subjects held in the base, to obtain more resistant and obedient individuals. Sector C: psychoactive aerosols released into the ventilation ducts to study how to condition the behaviour of whole populations. The green vapours in the ducts are compound 7: do not breathe without a filter."
+CLUE_19_TITLE,File: final internal report - experiments out of control
+CLUE_19_TEXT,"Final report, July 1992. First symptoms in the staff a few days ago, then the incident: the laboratory personnel went mad and the sector was sealed. Batches 7 and 9 are aggressive and no longer respond to commands; contact lost with the laboratory sector; two technicians are missing. The experiments are not giving the expected results and the duct contamination is getting worse. Suspending everything is recommended. Management refuses: 'the Directorate wants results'."
+MSG_DRONE_AIR_HIGH,"Moschito: warning, highly toxic air! Keep your mask on and check the filter."
+MSG_DRONE_WATER,Moschito: infected water ahead. Do not touch it and do not drink it.
+MSG_DRONE_EN_RAT,"Moschito: contact ahead: mutated rats. Fast, they bite in packs."
+MSG_DRONE_EN_SPIDER,"Moschito: contact ahead: mutated spiders, small and aggressive."
+MSG_DRONE_EN_EXMEMBER,"Moschito: contact ahead: former expedition member, infected. Keep your distance."
+MSG_DRONE_EN_MUTANT,"Moschito: contact ahead: infected expedition member. Keep your distance."
+MSG_DRONE_EN_SENTINEL,"Moschito: contact ahead: Russian sentinel droid. It shoots, stay out of its sight."
+MSG_DRONE_OFF_ON,Moschito: offensive mode on. I will fire at enemies in sight.
+MSG_DRONE_OFF_OFF,Moschito: offensive mode off.
+HUD_MAP,MAP
+HUD_DRONE_ATK,ATTACK
+MAP_YOU,YOU ARE HERE
+MSG_DRONE_LIFE,Moschito: LIFE FORM DETECTED - arachnid specimens nearby. Small. Many. Moving.
+MSG_EN_DOOR_LOCKED,The watertight door is dead. It needs the emergency power from the control post.
+MSG_DRONE_CLEAR,Moschito: no hostiles detected ahead. Moving on.
+LBL_NOTE,Read the note
+MSG_NOTE_KEY,"Handwritten note: the spare card for Hall 2 is taped under this table. Do not lose it again. Night shift, take care."
+LBL_TRAIN,Inspect the locomotive
+LBL_DC_TERMINAL,Read the log
+MSG_TRAIN_DEAD,The locomotive is dead. No power on the line: the station control post must supply it.
+MSG_DC_1,"Log 04 Jul 1992, 03:10 - Batch 7: aggression rising, feed refused. Samples sent to the laboratory sector."
+MSG_DC_2,"Log 09 Jul 1992, 22:40 - First symptoms in the night shift: tremors, no sleep, speech breaking up."
+MSG_DC_3,"Log 14 Jul 1992, 05:55 - Incident in the laboratory sector. Staff attacked each other. Contact lost."
+MSG_DC_4,"Log 14 Jul 1992, 06:20 - Laboratory sector sealed from the outside. Alarms in the other areas."
+MSG_DC_5,"Log 15 Jul 1992 - Order: close the base. All research data stays here, in the Data Center. The reactor stays on its own feed, down the energy line past the laboratory station."
+MSG_DC_DONE,All the experiment data is now copied. This is what the Directorate wanted buried.
+MSG_DRONE_JUNCTION,Moschito: the corridor splits. Left: station for the laboratory line. Right: Data Center. Both shutters have key readers and the same lock.
+MSG_DRONE_STATION,"Moschito: the station is dark. A train stands on platform one, no power on the line. The control post should be able to feed it."
+MSG_DRONE_DC,Moschito: server room on emergency lights. I can intercept some of the log files from here.
+MSG_O5_PC,"Terminal: backup request filed 15 Jul 1992. All research data to the Data Center, tape set 1970-1992. Station line closed after the last train."
+MSG_VENT_SPIDERS,Something is crawling out of the air vent!
+MSG_DRONE_OFF_WAIT,Moschito: weapon recharging. Ready in %d s.
+MSG_DRONE_OFF_EMPTY,Moschito: offensive mode depleted. Recharging for 30 s.
+MSG_DRONE_OFF_READY,Moschito: offensive mode recharged and ready.
+MSG_DRONE_OFF_HINT,"Moschito: I can fight too. Press ATTACK (or V) to switch me to offensive mode: 30 s of fire, then 30 s to recharge."
+MSG_LSKEY,You picked up the key tagged LABORATORY SECTOR. It opens the laboratories door in Room 2.
+MSG_LABS_NOKEY,The laboratories door needs the LABORATORY SECTOR key. Sector keys are signed out at the records office.
+MSG_LABS_OPEN,The reader turns green: the laboratories door opens.
+MSG_DCKEY,You take the heavy key tagged DATA CENTER / STATION LINE from Dr. Smirnov.
+MSG_DC_DOOR_NOKEY,Locked. The reader tag says: DATA CENTER / STATION LINE - key held by the laboratory sector.
+MSG_DC_DOOR_OPEN,The reader turns green: the shutter rises.
+MSG_LAB_NOTE,Note: Dr. Smirnov keeps the DATA CENTER key on him after the inventory. Nobody takes it out of the sector.
+MSG_DRONE_LABS,"Moschito: laboratory sector. The cages are open and empty. A body in a lab coat lies by the bench, a key tag at its side reads DATA CENTER."
+MSG_DRONE_O5,Moschito: records office. The key to the laboratory sector should be kept on this desk.
+DIARY_KEYS,KEYS
+KEY_OPENS,Opens:
+KEY_STATUS,Status:
+KEY_STATE_NONE,not found
+KEY_STATE_FOUND,"found, not used yet"
+KEY_STATE_USED,used
+KEY_HALL2_NAME,Electronic key HALL 2
+KEY_HALL2_DOOR,the glass door between Room 1 and Room 2 (needs power)
+KEY_OFFICES_NAME,Administrative offices key
+KEY_OFFICES_DOOR,the glass door to the administrative offices corridor
+KEY_LABSECTOR_NAME,Laboratory sector key
+KEY_LABSECTOR_DOOR,the laboratories door at the end of Room 2
+KEY_DC_NAME,Data Center / station line key
+KEY_DC_DOOR,the two shutters at the corridor junction (station and Data Center)
+LBL_ROBOT,Talk to the robot
+MSG_ROBOT_1,"LENIN DRONE 01042: ""The data center is sealed. Access requires the key held by Doctor Smirnov, in the laboratory. Doctor Smirnov is deceased. His vital signs ceased during the incident. The key remains with him."""
+MSG_ROBOT_2,"LENIN DRONE 01042: ""Proceed to the laboratory. Recover the key. Return to the data center door."""
+LBL_POST_POWER,Start emergency power
+LBL_POST_BREAKER,Close the main breaker
+LBL_POST_FEED,Switch on the line feed
+MSG_POST_BREAKER,"Main breaker closed. The panel hums and a relay clicks. Next: the line feed."
+MSG_POST_BREAKER_DONE,The main breaker is already closed.
+MSG_POST_FEED_DEAD,Nothing happens. The main breaker is open: close it first.
+MSG_POST_FEED,"Line feed on. The status lamp turns amber while the line charges..."
+LBL_POST_LOG,Read the service log
+MSG_POST_POWER,"Emergency power restored on the line. The cabin lamp turns green. The locomotive can be started from its cab."
+MSG_POST_ALREADY,Emergency power is already on.
+MSG_POST_LOG,"Service log 16 Jul 1992: Three of us stayed to hold the line. Surface does not answer. The air in the cabin is getting worse. If you read this, the key is not here."
+MSG_TRAIN_POWERED,"The locomotive has emergency power. Climb into the cab through the side door, start the engine, set the direction and the throttle."
+LBL_EXAMINE,Examine
+MSG_LINGERIN,"Badge: Dr. A. SMIRNOV, laboratory sector. The Data Center key is clipped to his coat. A line written on his sleeve: ""Do not open the cages."" He did not get far."
+LBL_SW_MAIN,Throw the main power lever
+MSG_RESET_STEP,Breaker holds. Next one.
+MSG_RESET_FAIL,"Wrong order: the breaker trips back. Start again with the plate order."
+MSG_RESET_OK,The radio room hums back to life. The service unit's display flickers on.
+MSG_RESET_DONE,The main lever is already up.
+MSG_ROBOT_DEAD,The service unit is dead. The main power lever on the west wall panel is down.
+MSG_DRONE_COMMS,"Moschito: radio room. An experimental Russian unit is parked inside, and the breaker panel is tripped. Its plate reads ROVENGA 0023050, the factory name, and LENIN DRONE 01042, the nickname the base gave it: one robot, two names. Throw the main lever on the west wall to power the room and wake it."
+LBL_TRAIN_START,Engine start
+LBL_TRAIN_DIR,Direction lever
+LBL_TRAIN_THR,Throttle
+LBL_TRAIN_BRAKE,Brake
+MSG_TRAIN_NOPOWER,No power on the line. Restore emergency power from the control post first.
+MSG_TRAIN_S1,Master switch on. Panel lights glow. Press again for the air pressure.
+MSG_TRAIN_S2,"Pressure rising... gauge in the green. Press again for the headlights and the engine."
+MSG_TRAIN_S3,"Headlights on. The engine catches and settles into a rough idle. Set the direction and the throttle."
+MSG_TRAIN_ALREADY,The engine is already running.
+MSG_TRAIN_STOP_FIRST,Stop the train before changing direction.
+MSG_TRAIN_FWD,Direction: forward to the laboratory station.
+MSG_TRAIN_REV,Direction: reverse to the departure platform.
+MSG_TRAIN_NOENG,The engine is not running. Use the engine start control first.
+MSG_TRAIN_THR0,Throttle: idle.
+MSG_TRAIN_THR1,Throttle: slow.
+MSG_TRAIN_THR2,Throttle: full.
+MSG_TRAIN_BRAKE,Brake applied.
+MSG_TRAIN_ARRIVED,The train stops at the laboratory station. The sector door beyond the platform is sealed.
+MSG_TRAIN_ARRIVED_END,"The train stops against the buffers of the energy station. End of the line."
+LBL_SPIDER_NOTE,Read the research notes
+MSG_SPIDER_1,"Research log, July 1992. Project ARACHNE: combat spiders to be used against enemy forces. Cheaper than missiles, and they need no factory: they breed on their own, by the thousands."
+MSG_SPIDER_2,"Their bite infects and kills. Control was to be achieved with radio waves. The field tests failed: the signal does not hold them."
+MSG_SPIDER_3,"Last entry: the terrariums were not enough, the colony is out. Do not open the cages. Seal the sector."
+LBL_DRONE_PROG,Reprogram Moschito
+MSG_DRONE_PROG_LOCKED,The terminal is dead. The comms tower must be rebooted first.
+MSG_DRONE_PROG_OK,"FlyBot 1200 firmware 2.1 installed. Life-form scan range extended."
+MSG_DRONE_PROG_DONE,Moschito already runs the new firmware.
+LBL_TRAIN_BOARD,Board the locomotive
+LBL_TRAIN_EXIT,Leave the cab
+LBL_TRAIN_HORN,Horn
+LBL_TRAIN_EMERG,Emergency brake
+MSG_TRAIN_BOARDED,"You are in the cab. On the desk: start key, horn, direction, throttle, brake and the red emergency stop."
+MSG_TRAIN_EXIT_STOP,Stop the train before you leave the cab.
+MSG_TRAIN_NO_PLATFORM,"No platform here, only the tunnel wall. Drive on or back up before you get off."
+MSG_TRAIN_EMERG,Emergency brake. The train stops hard.
+MSG_DOG_JOIN,"Rex (DogBot Series 999) online. Quadruped combat droid assigned to escort you. It will engage hostiles on sight."
+MSG_DOG_DOWN,"Rex (DogBot Series 999): critical damage. Unit disabled, rebooting."
+MSG_DOG_BACK,"Rex (DogBot Series 999): reboot complete. Unit back in escort mode, reduced armour."
+MSG_DOG_COOL,"Rex (DogBot Series 999): weapon overheated. Cooling for 60 seconds."
+MSG_DOG_READY,"Rex (DogBot Series 999): weapon ready."
+LBL_SW_LIGHTS,Toggle the room lights
+LBL_SW_SCREENS,Toggle the monitors
+LBL_SW_DOOR,Toggle the door override
+LBL_SW_DROID,Wake or standby LENIN DRONE 01042
+LBL_SW_RXPWR,Radio power
+LBL_SW_FREQ,Tune the radio
+MSG_SW_LIGHTS_ON,Room lights on.
+MSG_SW_LIGHTS_OFF,Room lights off.
+MSG_SW_SCREENS_ON,Monitors on.
+MSG_SW_SCREENS_OFF,Monitors off.
+MSG_SW_DOOR_ON,Door override: the radio room door slides open.
+MSG_SW_DOOR_OFF,Door override: the radio room door slides shut.
+MSG_SW_DROID_ON,LENIN DRONE 01042: lamp on.
+MSG_SW_DROID_OFF,LENIN DRONE 01042 goes to standby.
+MSG_SW_RADIO_ON,Radio on. A hiss of static fills the room.
+MSG_SW_RADIO_OFF,Radio off.
+MSG_SW_FREQ,You turn the dial. Only static answers.
+MSG_ROBOT_WAKE,"LENIN DRONE 01042: ""Unit zero one zero four two, experimental series. Online. I have full records of this base. State your purpose."""
+LBL_LAB2_LOCK,Try the door
+MSG_LAB2_LOCK,Lock destroyed. Short circuit.
+LBL_NUKE_DOOR,Open reactor door
+MSG_NUKE_SEALED,"I am sorry, Dax. That door is sealed. Radiation door, no power. LENIN DRONE 01042 in the Radio Room may know a way in."
+MSG_NUKE_OPEN,"Override accepted. The reactor door is sinking into the floor."
+LBL_VALVE_A,Close valve A
+LBL_VALVE_B,Close valve B
+LBL_PUMP_BREAKER,Cut the pump breaker
+MSG_VALVE_A,Valve A closed. Coolant flow dropping.
+MSG_VALVE_B,Valve B closed. Pumps are running dry.
+MSG_VALVE_ORDER,Valve B is locked. Close valve A first.
+MSG_BREAKER_LOCKED,Breaker locked: both valves must be closed first.
+MSG_COOL_STOP,"COOLING SYSTEM OFFLINE. Core temperature rising. Critical in 3 minutes. Evacuate through the service duct on the right."
+MSG_GLASS_SEALED,The glass doors slam shut behind you. They will not open again: stop the cooling and leave through the service duct.
+LBL_GLASS_DOOR,Try the glass door
+MSG_GLASS_STUCK,"Sealed, it will not open. Close valve A, then valve B, then the pump breaker: the emergency exit on the right unlocks."
+MSG_GLASS_STUCK_RUN,The glass door stays sealed. Leave through the emergency exit on the right!
+MSG_SPIDER_FEET,Something is biting at your feet! Small spiders: look down and shoot.
+MSG_GLASS_CRACK,The glass is cracking under the weight. It holds... for now.
+MSG_ESC_OPEN,Emergency exit unlocked.
+MSG_ESC_LOCKED,Emergency exit locked. Stop the cooling system first.
+LBL_ESC_DOOR,Open the exit door
+LBL_ESC_HANDLE,Turn the handle
+LBL_HATCH,Climb out
+MSG_HATCH_EARLY,"The hatch is bolted. There is no reason to leave: the reactor is still running."
+MSG_END_BLAST,"The reactor core goes critical.
+
+Zogred Mine and the Lenin base vanish in a flash.
+
+DAX IS DEAD."
+MSG_END_ESCAPE,"You climb out of the manhole into a small brick hut and push the iron door open. The desert. The wind. Far behind you, the mine and the base collapse.
+
+The spider sample stays in its tomb. The Company has lost its weapon.
+
+DAX LIVES."
+MSG_END_WIN_TITLE,YOU ESCAPED
+HUD_MELTDOWN,CORE MELTDOWN IN
+MSG_COMPANY_1,"THE COMPANY (radio): Dax, this is the Company. The line is weak. Your priority is a live specimen of the small spider. Bring one back intact. Nothing else matters."
+MSG_DAX_1,"Dax: A live specimen. They never wanted a rescue. They want the spiders as weapons."
+MSG_ROBOT_3,"LENIN DRONE 01042: ""To destroy the colony, stop the cooling of the reactor. The reactor hall on level minus three is the weak point. The control room door is closed and needs its key."""
+LENIN_1,"LENIN DRONE 01042: ""Unit zero one zero four two, experimental series. Online. I have full records of this base. State your purpose."""
+LENIN_2,"LENIN DRONE 01042: ""The data center is sealed. Access requires the key held by Doctor Smirnov, in the laboratory."""
+LENIN_3,"LENIN DRONE 01042: ""Doctor Smirnov is deceased. His vital signs ceased during the incident. The key remains with him."""
+LENIN_4,"LENIN DRONE 01042: ""Proceed to the laboratory. Recover the key. Return to the data center door."""
+LENIN_5,"LENIN DRONE 01042: ""Data center sealed. Authorization key required."""
+LENIN_6,"LENIN DRONE 01042: ""Key accepted. Data center access granted."""
+LENIN_Q1,THE DATA CENTER
+LENIN_Q2,DOCTOR SMIRNOV
+LENIN_Q3,THE REACTOR
+LENIN_Q4,PROJECT ARACHNE
+LENIN_Q5,WHAT SHOULD I DO
+LENIN_A4,"LENIN DRONE 01042: ""Project ARACHNE bred combat spiders for use against enemy forces. The colony escaped containment in July 1992. It cannot be stopped from outside."""
+LENIN_7,"LENIN DRONE 01042: ""I hold the records of every sector, every experiment, and every person in this base. Ask, and I will answer."""
+MSG_MOSCHITO_PLAN,"Moschito: plan: stop the cooling and let the base collapse on the colony. The sample stays in the tomb where the base staff left it. Run for the service duct when the timer starts."
+BP_DAX_T,"DAX - Team leader"
+BP_DAX_B,"Code name. Ex-special-forces colonel.
+Mercenary hired by the Company.
+Rifle, pistol, torch, filter mask.
+He can die."
+BP_REX_T,"REX - DOGBOT SERIES 999"
+BP_REX_B,"American-made combat droid, current model.
+Quadruped, armoured, olive, grey and black.
+Escorts Dax and engages hostiles on sight."
+BP_MOS_T,"MOSCHITO - FlyBot 1200"
+BP_MOS_B,"American-made armed drone, current model.
+Four rotors. Life-form scan and hazard marking.
+Can be reprogrammed at a terminal."
+HUD_SETTINGS,SET
+SET_TITLE,SETTINGS
+SET_SUB,Audio. Changes are applied at once and saved.
+SET_MASTER,MASTER
+SET_MUSIC,MUSIC
+SET_SFX,EFFECTS
+SET_AMBIENT,AMBIENT
+SET_VOICE,VOICE
+SET_ON,ON
+SET_OFF,OFF
+SET_MUTED,MUTED
+SET_RESET,RESET
+SET_BACK,BACK
+MSG_DRONE_CODE_AGAIN,"Moschito: the door is still sealed. Four digits: the birth year of Lenin, 1870."
+MSG_DRONE_CONTACT,"Moschito: contact: %d life signs ahead, nearest %d m."
+MSG_DRONE_UNKNOWN,"Moschito: unknown presence, %d m, moving."
+MSG_REX_RECON,"Rex (DogBot Series 999): perimeter checked. Clear."
+MSG_DRONE_BATS,"Moschito: bats. No threat."
+LBL_ARCADE_PLAY,PLAY (5 RUBLES)
+LBL_ARCADE_TOKENS,TAKE TOKENS
+MSG_ARCADE_NOCOINS,You need 5 rubles to play. The token jar on the table has some.
+MSG_ARCADE_TOKENS,You take a handful of tokens from the jar. 20 rubles.
+MSG_DRONE_MANHOLE,Moschito: open manhole ahead. Do not step in. Something is moving down there.
+MSG_MANHOLE_DEATH,You fall three metres down the shaft. The dark takes you.
+MSG_FINAL_RADIO_DAX,"Extraction, this is Dax. Mission complete. I need pickup at my position. Marking with blue smoke."
+MSG_FINAL_RADIO_REPLY,"Copy, Dax. Blue smoke identified. Inbound, ten minutes."
+MSG_STATION_LOG,"Shift log, Zogred-2: the reactor panel key is kept in the canteen, nobody trusted the lockers. Second table from the door, the middle one. - R."
+MSG_REACTORKEY,You picked up a purple key card tagged REACTOR CONTROL PANEL.
+MSG_NUKE_NEEDKEY,"The droid has released the lock, but the panel still needs the REACTOR CONTROL key card. A shift log mentioned the canteen at Zogred-2 station."
+MSG_DRONE_REACTORKEY,Moschito: there is a key card on a canteen table. Reactor control.
+KEY_REACTOR_NAME,Reactor control key card
+KEY_REACTOR_DOOR,the reactor door panel (with the Russian droid's release)
+LBL_BAR_ORDER,Order soup (4 rubles)
+MSG_BAR_SOUP,Hot soup. Too salty. It works. (+15 health)
+MSG_BAR_NOMONEY,The soup costs 4 rubles. You are short.
+MSG_BAR_FULL,You are not hungry. The soup can wait.
+LBL_BILLIARD,Look at the table
+MSG_BILLIARD,A game was left unfinished. The dust on the cloth says nobody came back to finish it.
+LBL_BONE,Pick up the bone
+MSG_BONE,"A bone, from the canteen kitchen. Rex logs it as an unknown organic object and sweeps it with its sensor anyway."
+LBL_UV_TORCH,Take the UV torch
+MSG_UV_FOUND,"An ultraviolet torch from the maintenance bench. Press the torch key again to switch between white and ultraviolet light."
+MSG_TORCH_UV,Ultraviolet light.
+MSG_SEAL_FOUND,Soviet seal %d of %d found. See the diary.
+MSG_SEAL_ALL,All six seals found. Something in the base has been waiting for this.
+DIARY_SEALS,Soviet seals
+DIARY_SEALS_INTRO,"Six brass seals were hidden around the base when the lab was walled up. Each one is in a place you can reach without opening anything that is closed."
+SEAL_1_NOTE,"Buried under rubble in the mine gallery. Rex can excavate where I cannot."
+SEAL_2_NOTE,"Inside a spider cocoon in the canteen, with a staff badge. Needs a blade."
+SEAL_3_NOTE,"Locker 7 in the cloakroom. The code was written on the bathroom mirror, visible only in ultraviolet light."
+SEAL_4_NOTE,"Behind the duct grille in the radio room. Only Moschito fits through."
+SEAL_5_NOTE,"The snack machine in room 1 jams on the third purchase and drops it."
+SEAL_6_NOTE,"Under the shift register at the intermediate station."
+LBL_LOCKER7,Open locker 7
+MSG_LOCKER7_EMPTY,Locker 7 is empty now.
+MSG_LOCKER7_OPEN,"Inside, wrapped in a rag: a round brass seal with a hammer and a star."
+MSG_MIRROR_UV,"Under the ultraviolet light, writing appears on the mirror."
+LBL_SEAL_DIG,Dig under the rubble
+MSG_SEAL_DIG_NO,"A pile of rubble with something round and metallic glinting under it. Too heavy to move by hand. Rex could excavate it, if it were closer."
+MSG_SEAL_DIG_YES,"Rex excavates the rubble with its forelimbs and uncovers a round brass seal with a hammer and a star."
+LBL_VENT,Look into the vent
+MSG_VENT_NO,"Behind the grille: a duct, far too narrow for you. Moschito could fit."
+MSG_VENT_DRONE,"Moschito slips into the duct and comes back dragging a round brass seal."
+MSG_VENT_EMPTY,The duct is empty now.
+LBL_CIPHER,Read the notebook
+MSG_CIPHER,"A notebook of columns of capital letters. The last page says: SHIFT THREE, LIKE THE OLD DAYS. It is added to the diary."
+DIARY_CIPHER,Encrypted notebook
+DIARY_CIPHER_TEXT,"VLA VHDOV ZHUH KLGGHQ. RQH XQGHU WKH URFN LQ WKH PLQH. RQH LQ ORFNHU VHYHQ. RQH LQ WKH GXFW RI WKH UDGLR URRP. WKH UHVW DUH GHHSHU.
+
+The last page: SHIFT THREE, LIKE THE OLD DAYS."
+MSG_GHOST_1,"...static... Zogred control, do you read... the lower door is still open... we can hear them walking..."
+MSG_GHOST_2,"...do not send the second shift. Repeat, do not send the second shift..."
+MSG_GHOST_3,"...seal it from outside. Six brass seals, six hiding places... shift three, like the old days..."
+MSG_GHOST_4,"...the sample stays in the tomb. Nobody carries it up. Nobody..."
+LBL_SEARCH_BODY,Search the body
+MSG_BODY_1,"A staff badge: LENIN BASE, shift supervisor. On the back, in pen: L7 - look in the mirror, bring a violet light."
+MSG_BODY_2,"A wristwatch stopped at 02:14. Scratched inside the case: the rock in gallery A is loose. The droid can excavate."
+MSG_BODY_3,"A creased photo of a child and a note: the little one fits where I could not. Duct, radio room."
+LBL_PROG_CONSOLE,Use the programmers' console
+MSG_PROG_LOG,"LOG, JULY 1992. ARACHNE sample moved to the lower tomb. Do not retrieve it. The lab will be walled up from outside and the six brass seals hidden in the base. - the programming team"
+LBL_SEAL6,Look under the register
+MSG_SEAL6_FOUND,"Under the shift register, a round brass seal someone slid out of sight."
+MSG_SEAL5_JAM,"The snack machine jams, shudders, and drops a round brass seal into the tray."
+LBL_COCOON,Cut the cocoon
+MSG_COCOON_NO,"A fat cocoon of spider silk, something hard inside. Your hands are not enough. You need a blade."
+MSG_COCOON_CUT,"You cut the cocoon open. Inside: a staff badge and a round brass seal."
+LBL_VAULT_HATCH,Insert the six seals
+MSG_VAULT_LOCKED,"A numbered plate with six round slots. Only the seals will fit. You do not have them all."
+MSG_VAULT_OPEN,"Six seals, six clicks. The back of the locker swings away. Cold air, and a stair down."
+LBL_VAULT_LOG,Read the plaque
+MSG_VAULT_TRUTH,"The lowest floor was never a lab. It was a cage. Six specimens, a team that stopped asking questions, and a wall poured in July 1992 so nobody could prove any of it."
+LBL_VAULT_SAMPLE,Take the sample
+MSG_VAULT_SAMPLE,"A glass vial, still glowing green. You think about the colony, the cocoons, the people. You put it back. Some things should stay in the tomb."
+LBL_VAULT_EXIT,Go back up
+MSG_END_VAULT_TRUTH,"You know what lies under the sand: six specimens, a poured wall, a tomb. Nobody will believe you. You will remember."
+MSG_END_VAULT_LEFT,"You left the sample in the tomb, with the others. Under the sand it keeps its silence. You hope it stays that way."
+LBL_RARE_RUBLE,Take the old coin
+MSG_RARE_RUBLE,"An old gold ruble, dusty. Somebody hid it up here a long time ago. +15 rubles."
+MSG_ROBOT_RU,"РОВЕНГА 0023050: ""Я блок «Ровенга» 0023050, на базе меня зовут «Ленин-дрон» 01042. Активирован 28 октября 1990 года. Готов к службе.""\n[Subtitle: ROVENGA 0023050: ""I am unit Rovenga 0023050; on the base they call me Lenin Drone 01042. Activated on 28 October 1990. Ready for service.""]"
+MSG_ROBOT_RU_AGAIN,"РОВЕНГА 0023050: ""Не понимаю. Язык не загружен.""\n[Subtitle: ""I do not understand. No language pack loaded.""]"
+MSG_DRONE_LANG,"Moschito: it speaks Russian. Interface it with the communications computer and download the English language pack. I will guide you."
+LBL_ROBOT_LINK,Interface the robot
+MSG_LANG_LOCKED,The computer is dead. Throw the main power lever first.
+MSG_LANG_0,"Moschito: step one. Plug the data cable into the robot's service port."
+MSG_LANG_1,"Cable connected. Moschito: step two. Open the terminal."
+MSG_LANG_2,"Terminal open. Moschito: step three. Select the language pack: ENGLISH v2.1, and start the download."
+MSG_LANG_DL,"Downloading ENGLISH v2.1. Moschito: hold on, it is slow."
+MSG_LANG_DONE,"Download complete. Moschito: restarting the robot."
+MSG_LANG_ALREADY,"The robot already speaks English."
+LBL_NOTICE,Read the notice
+MSG_NOTICE_OFFICES,"Notice: SECTOR KEYS ARE SIGNED OUT AT OFFICE 5 (RECORDS). Return them to the desk after use. Keys do not leave the sector they belong to."
+MSG_DRONE_TRACKS_1,"Moschito: the glass door ahead leads up to the ventilation control. Worth a look."
+MSG_DRONE_TRACKS_2,"Moschito: the line runs on to the Zogred-2 station, with a mess hall and dormitories. I have noted all three in the diary."
+LENIN_Q0,BASE STATUS REPORT
+LENIN_Q6,How do I stop everything?
+LENIN_REPORT,"LENIN DRONE 01042: ""Status report, base Zogred. Power: main supply restored, reserve cells low. Ventilation: below standard, lower sectors toxic. Containment: failed in July 1992. Damage: structural, sectors three to nine. Seal of 1992: breached from outside. Hostile life forms: present, numerous. Reactor: running, cooling circuit degraded. End of report."""
+LENIN_STOP,"LENIN DRONE 01042: ""You stop everything by blowing up the reactor. The door of the reactor control room is closed. Find the key. Shift keys were kept at the Zogred-2 station, on the line to the reactor."""
+MSG_SEALHINT_a_1,Moschito: something round and metallic glints under that rubble. Too heavy for us. Rex could dig it out.
+MSG_SEALHINT_a_2,Moschito: that cocoon has something hard inside. Silk this thick needs a blade.
+MSG_SEALHINT_a_3,"Moschito: odd smears on the mirror, like fluorescent paint. A violet light might show them. The workshop bench kept maintenance gear."
+MSG_SEALHINT_b_3,"Moschito: locker 7 has a four-digit lock. Whoever set it left the code somewhere, probably in violet ink."
+MSG_SEALHINT_a_4,"Moschito: a vent grille, too narrow for a person. A small machine could fit. I could fit."
+MSG_SEALHINT_a_5,"Moschito: the snack machine is wedged and something metallic rattles inside. Keep buying, it may drop it."
+MSG_SEALHINT_a_6,Moschito: the shift register sits crooked on the table. Look under it.
+SEALHINT_1,Something round and metallic under rubble in the mine gallery. Too heavy for hands: Rex might dig it out.
+SEALHINT_2,A cocoon in the canteen with something hard inside. Silk this thick needs a blade.
+SEALHINT_3,"Locker 7 in the cloakroom has a four-digit code, probably written in violet ink on the bathroom mirror. A UV torch may be on the workshop maintenance bench."
+SEALHINT_4,"A vent grille in the radio room, too narrow for a person. Moschito could fit."
+SEALHINT_5,The snack machine in room 1 rattles with something metallic. Keep buying.
+SEALHINT_6,The shift register at the Zogred-2 station sits crooked. Something may be under it.
+DIARY_SEALS_COUNT,Found: %d of %d
+HOSTILE_ONE,HOSTILE LIFE FORM DETECTED
+HOSTILE_MANY,MULTIPLE HOSTILE LIFE FORMS DETECTED
+HOSTILE_SUB_S1,Movement ahead of you. Small and fast. Weapon ready.
+HOSTILE_SUB_S2,Something is coming. Keep your back to a wall.
+HOSTILE_SUB_S3,Contact incoming. It is crawling toward us.
+HOSTILE_SUB_M1,Human-sized signature. Vital signs are wrong. Keep your distance.
+HOSTILE_SUB_M2,Infected contact incoming. Do not let it close in.
+HOSTILE_SUB_M3,A person-shaped signal is moving. It is not friendly.
+HOSTILE_SUB_N1,Several signals converging. Find cover and hold your ground.
+HOSTILE_SUB_N2,Multiple contacts closing in. Do not get surrounded.
+HOSTILE_SUB_N3,They are coming together. Shoot the first ones and back off.
+HOSTILE_PATROL_1,sweeping the area around you. Stay in cover.
+HOSTILE_PATROL_2,checking the corners and the open doors. Back in a moment.
+HOSTILE_PATROL_3,scouting the surrounding rooms. I will not go far.
+HOSTILE_PATROL_OBJ,something worth a look over there. I have marked it.
+HOSTILE_PATROL_DOOR,an open door here. Nothing inside for now.
+HOSTILE_PATROL_VENT,a duct opening. It is clear for now.
+HOSTILE_GUARD_1,I will cover you. Stay behind me.
+HOSTILE_GUARD_2,drawing their attention. Move.
+HOSTILE_GUARD_3,I am between you and them. Shoot now.
+LBL_CAVE_LIGHTS,Emergency lights
+MSG_CAVE_LIGHTS_ON,Emergency lights on. Whatever comes out of the rock will be in plain sight.
+MSG_DRONE_CAVE_DARK,"Moschito: too dark in this cave to see them coming. There is an emergency light panel by the generator: look for the blinking red lamp."
+MSG_GLASS_NOPOWER,"No power: the sliding door does not move. Start the generator first."

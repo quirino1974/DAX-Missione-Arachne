@@ -1,0 +1,11 @@
+kind,hp,speed,dmg,attack_range,sight,dd
+rat,5,4.6,7,1.15,20,x3
+spider,1,4.0,5,0.85,18,explode
+exmember,4,1.7,18,1.3,26,kill
+mutant,6,2.3,14,1.35,26,kill
+sentinel,10,1.8,10,7.0,16,x3
+spiderling,1,3.5,2,0.75,14,explode
+spitter,3,2.0,5,8.0,16,x3
+ceiling,1,2.4,3,0.9,4.5,explode
+cocoon,4,0,0,2.8,4.5,x3
+hunter,8,4.5,10,1.25,20,x3

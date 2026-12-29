@@ -1,0 +1,22 @@
+DAX: MISSIONE ARACHNE - NOTE DI RILASCIO
+Autore: Quirino Scaramastra
+
+29 DICEMBRE 2026 - VERSIONE 1.0 CANDIDATE (GIOCO DI PROVA)
+------------------------------------------------
+Prima pubblicazione.
+- Livello di superficie con il campo base e livello sotterraneo: gallerie, uffici,
+  laboratori, data center, stazione, bunker e reattore.
+- Armi, torcia, diario e indizi, segreti, sala giochi con cabinati, flipper e jukebox.
+- Compagni: il cane robot Rex e il drone Moschito.
+- Nemici: ragni, mutanti, pipistrelli, robot ostili e sentinelle.
+- Musica, voci, filmato iniziale e finale.
+- Testi e voci solo in inglese.
+- Comandi touch per Android, mouse e tastiera per Linux e Windows.
+- Pacchetti di installazione per Linux e Windows.
+- Corretta la porta a vetri davanti al reattore, che si trovava gia' chiusa.
+
+Limiti noti
+- Lavoro in corso, senza supporto.
+- Versione Windows non provata su Windows.
+- APK firmato con la chiave di prova.
+- Le prestazioni dipendono dal dispositivo.

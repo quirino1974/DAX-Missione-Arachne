@@ -1,0 +1,31 @@
+DAX: MISSIONE ARACHNE - REQUISITI
+Autore: Quirino Scaramastra
+
+PER GIOCARE
+-----------
+Android    Telefono o tablet ARM a 64 bit (arm64-v8a), Android 7 o successivo, Vulkan.
+           Circa 480 MB di download per l'APK.
+Linux      x86_64, scheda video con driver Vulkan (in mancanza il gioco prova OpenGL 3).
+           Circa 600 MB di spazio.
+Windows    Windows 10 o 11 a 64 bit, scheda video con Vulkan o Direct3D 12. Circa 600 MB.
+           Versione non provata su Windows.
+Nessuna connessione di rete e nessuna porta necessaria.
+
+PER APRIRE O MODIFICARE IL PROGETTO
+-----------------------------------
+- Godot Engine 4.8 stabile (versione standard). Renderer: Mobile (Vulkan).
+- Circa 3 GB di spazio: sorgenti circa 0,9 GB, piu' la cache di importazione .godot.
+- Il primo import richiede alcuni minuti.
+
+PER CREARE I PACCHETTI
+----------------------
+- Modelli di esportazione di Godot 4.8.
+- Android: JDK 17, Android SDK (platform-tools, build-tools, platform).
+- Linux: sh, tar, sha256sum.
+- Windows: NSIS 3 (makensis) e Python 3.
+
+PER RIGENERARE GLI ASSET (FACOLTATIVO)
+--------------------------------------
+- Blender 5.x (provato con 5.3.1), renderer Cycles.
+- Python 3 con numpy e Pillow per gli script di texture e audio.
+- Piper e i modelli vocali en_US (kristin, john, joe) e ru_RU (dmitri) per le voci.

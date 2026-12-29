@@ -1,0 +1,36 @@
+DAX: Missione Arachne - Windows x86_64
+
+Gioco di prova, senza supporto. Autore: Quirino Scaramastra - www.mdsc.it
+Licenza: vedi LICENSE.txt (codice MIT, contenuti originali CC BY 4.0 con menzione dell'autore).
+
+AVVISO: la versione Windows NON e' stata provata su un computer Windows.
+
+VERSIONE 29/12 (sera)
+  Corretta la porta a vetri davanti al reattore, che si trovava gia chiusa.
+  I salvataggi delle versioni precedenti restano validi.
+
+INSTALLAZIONE
+  Esegui DAX-Missione-Arachne-setup.exe. L'installazione e' per il solo utente
+  (niente amministratore) e crea il collegamento sul desktop e nel menu Start.
+  Il programma non e' firmato: Windows SmartScreen puo' mostrare un avviso
+  ("Ulteriori informazioni", poi "Esegui comunque").
+
+RIMOZIONE
+  Impostazioni > App > DAX: Missione Arachne > Disinstalla, oppure dal menu Start.
+  I salvataggi restano in %APPDATA%\godot\app_userdata\Dax
+
+REQUISITI
+  Windows 10 o 11 a 64 bit, scheda video con Vulkan o Direct3D 12. Circa 600 MB.
+
+COMANDI
+  W A S D o frecce   muoversi          SHIFT          correre in avanti
+  Mouse              guardare          Tasto sinistro sparare
+  Tasto destro o B   due canne insieme R              ricaricare
+  Q o rotellina      cambiare arma     X              tipo di cartuccia
+  E o SPAZIO         usare (porte, treno, ascensore, cabinati)
+  F                  torcia            T              proiettili traccianti
+  G                  granata a gas     V              attacco del drone
+  M                  mappa             TAB            diario e obiettivi
+  ESC                pausa, chiudi, libera il mouse
+  F11 (o ALT+INVIO)  schermo intero / finestra
+  Sala giochi        frecce o WASD, SPAZIO, ESC per uscire

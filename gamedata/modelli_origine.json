@@ -1,0 +1,3190 @@
+{
+ "modelli": {
+  "assets/models/bodies/cad_bozzolo_appeso.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_cocoon_af.py"
+  },
+  "assets/models/bodies/cad_bozzolo_disteso.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_cocoon_af.py"
+  },
+  "assets/models/bodies/cad_bozzolo_parete.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_cocoon_af.py"
+  },
+  "assets/models/bodies/cad_bozzolo_vuoto.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_cocoon_af.py"
+  },
+  "assets/models/bodies/cad_capo_seduto.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_capo_seduto_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_capoturno_parete.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_capoturno_parete_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_infetto_fianco.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_infetto_fianco_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_infetto_prono.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_infetto_prono_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_infetto_supino.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_infetto_supino_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_fianco.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_fianco_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_gas.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_gas_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_prono.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_prono_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_seduto.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_seduto_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_sgabello.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_sgabello_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_tavola.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_operaio_tavola_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_prop_maschera.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_props.py"
+  },
+  "assets/models/bodies/cad_prop_radio.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_props.py"
+  },
+  "assets/models/bodies/cad_prop_registratore.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_props_af.py"
+  },
+  "assets/models/bodies/cad_prop_scarpa.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_props_af.py"
+  },
+  "assets/models/bodies/cad_prop_tessera.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_props.py"
+  },
+  "assets/models/bodies/cad_prop_tessera_mdsc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_props_af.py"
+  },
+  "assets/models/bodies/cad_prop_torcia.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_props.py"
+  },
+  "assets/models/bodies/cad_prop_zaino.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse_props.py"
+  },
+  "assets/models/bodies/cad_scienziato_fianco.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_scienziato_fianco_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_scienziato_parete.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_scienziato_parete_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_scienziato_prono.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_scienziato_prono_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_scienziato_seduto.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_scienziato_seduto_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_scienziato_supino.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_scienziato_supino_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_scienziato_tavola.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_scienziato_tavola_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_smirnov.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_smirnov_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_sovietico_fianco.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_sovietico_fianco_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_sovietico_prono.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_sovietico_prono_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_sovietico_seduto.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_sovietico_seduto_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_sovietico_supino.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_sovietico_supino_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_sovietico_tavola.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_sovietico_tavola_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_fianco.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_fianco_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_parete.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_parete_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_prono.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_prono_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_seduto.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_seduto_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_supino.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_supino_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_teso.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_spedizione_teso_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_tuta_fianco.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_tuta_fianco_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_tuta_prono.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_tuta_prono_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_tuta_seduto.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_tuta_seduto_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_tuta_supino.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/cad_tuta_supino_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corpse.py"
+  },
+  "assets/models/bodies/camice_prono.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bodies.py"
+  },
+  "assets/models/bodies/camice_supino.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bodies.py"
+  },
+  "assets/models/bodies/divisa_prono.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bodies.py"
+  },
+  "assets/models/bodies/divisa_supino.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bodies.py"
+  },
+  "assets/models/bodies/tuta_prono.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bodies.py"
+  },
+  "assets/models/bodies/tuta_supino.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bodies.py"
+  },
+  "assets/models/creatures/bat_lo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bat_lo.py"
+  },
+  "assets/models/creatures/ex_chest.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/ex_farm.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/ex_farm_big.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/ex_head.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/ex_hips.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/ex_shin.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/ex_thigh.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/ex_uarm.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/ex_uarm_big.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/hunter_abd.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hunter.py"
+  },
+  "assets/models/creatures/hunter_fang.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hunter.py"
+  },
+  "assets/models/creatures/hunter_femur.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hunter.py"
+  },
+  "assets/models/creatures/hunter_head.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hunter.py"
+  },
+  "assets/models/creatures/hunter_thorax.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hunter.py"
+  },
+  "assets/models/creatures/hunter_tibia.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hunter.py"
+  },
+  "assets/models/creatures/mutant.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/mutant.py"
+  },
+  "assets/models/creatures/mutant_anim.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/mutant.py"
+  },
+  "assets/models/creatures/mutant_base1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/mutant.py"
+  },
+  "assets/models/creatures/mutant_base2.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/mutant.py"
+  },
+  "assets/models/creatures/mutant_cave2.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/mutant.py"
+  },
+  "assets/models/creatures/mutant_cave3.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/mutant.py"
+  },
+  "assets/models/creatures/sentinel.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/sentinel.py"
+  },
+  "assets/models/creatures/spider_abd.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/spider_fang.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/spider_femur.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/spider_head.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/spider_thorax.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/spider_tibia.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/creature.py"
+  },
+  "assets/models/creatures/spider_tiny.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/spider_tiny.py"
+  },
+  "assets/models/creatures/spitter_abd.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hunter.py"
+  },
+  "assets/models/pista_c/arms_dagger_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_dagger_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_double_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_double_pc_fire.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_double_pc_fire_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_double_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_flame_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_flame_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_m60_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_m60_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_pistol_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_pistol_pc_fire.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_pistol_pc_fire_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_pistol_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_rifle_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_rifle_pc_fire.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_rifle_pc_fire_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_rifle_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_shotgun_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_shotgun_pc_fire.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_shotgun_pc_fire_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_shotgun_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_magnum_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/arms.py"
+  },
+  "assets/models/pista_c/arms_magnum_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/arms.py"
+  },
+  "assets/models/pista_c/arms_launcher_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/arms.py"
+  },
+  "assets/models/pista_c/arms_launcher_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/arms.py"
+  },
+  "assets/models/pista_c/fifty_box_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/fifty.py"
+  },
+  "assets/models/pista_c/fifty_mag_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/fifty.py"
+  },
+  "assets/models/pista_c/fifty_mag_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/fifty.py"
+  },
+  "assets/models/pista_c/fifty_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/fifty.py"
+  },
+  "assets/models/pista_c/fifty_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/fifty.py"
+  },
+  "assets/models/pista_c/fifty_slide_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/fifty.py"
+  },
+  "assets/models/pista_c/fifty_slide_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/fifty.py"
+  },
+  "assets/models/pista_c/bugnade_box_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/bugnade.py"
+  },
+  "assets/models/pista_c/bugnade_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/bugnade.py"
+  },
+  "assets/models/pista_c/launcher_box_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/launcher.py"
+  },
+  "assets/models/pista_c/launcher_drum_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/launcher.py"
+  },
+  "assets/models/pista_c/launcher_nade_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/launcher.py"
+  },
+  "assets/models/pista_c/launcher_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/launcher.py"
+  },
+  "assets/models/pista_c/launcher_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/launcher.py"
+  },
+  "assets/models/pista_c/magnum_box_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/magnum.py"
+  },
+  "assets/models/pista_c/magnum_cyl_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/magnum.py"
+  },
+  "assets/models/pista_c/magnum_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/magnum.py"
+  },
+  "assets/models/pista_c/magnum_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/magnum.py"
+  },
+  "assets/models/pista_c/magnum_rnd_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/magnum.py"
+  },
+  "assets/models/pista_c/arms_smg_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_smg_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_torch_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/arms_torch_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/gloves.py"
+  },
+  "assets/models/pista_c/bench_lab_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/vaultprops_pc.py"
+  },
+  "assets/models/pista_c/bench_lab_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/vaultprops_pc.py"
+  },
+  "assets/models/pista_c/crate_sample_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/vaultprops_pc.py"
+  },
+  "assets/models/pista_c/crate_sample_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/vaultprops_pc.py"
+  },
+  "assets/models/pista_c/dagger_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/dagger.py"
+  },
+  "assets/models/pista_c/dagger_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/dagger.py"
+  },
+  "assets/models/pista_c/dd_box_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/dumdum.py"
+  },
+  "assets/models/pista_c/dd_box_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/dumdum.py"
+  },
+  "assets/models/pista_c/dd_crate20_open_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/dd_crate.py"
+  },
+  "assets/models/pista_c/dd_crate20_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/dd_crate.py"
+  },
+  "assets/models/pista_c/dd_crate50_open_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/dd_crate.py"
+  },
+  "assets/models/pista_c/dd_crate50_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/dd_crate.py"
+  },
+  "assets/models/pista_c/dd_shell_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/dumdum.py"
+  },
+  "assets/models/pista_c/dd_shell_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/dumdum.py"
+  },
+  "assets/models/pista_c/double2_bar_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/double2.py"
+  },
+  "assets/models/pista_c/double2_bar_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/double2.py"
+  },
+  "assets/models/pista_c/double2_body_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/double2.py"
+  },
+  "assets/models/pista_c/double2_body_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/double2.py"
+  },
+  "assets/models/pista_c/double2_cane_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/double2.py"
+  },
+  "assets/models/pista_c/double2_cane_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/double2.py"
+  },
+  "assets/models/pista_c/double_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/double.py"
+  },
+  "assets/models/pista_c/double_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/double.py"
+  },
+  "assets/models/pista_c/flame_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/flamethrower.py"
+  },
+  "assets/models/pista_c/flame_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/flamethrower.py"
+  },
+  "assets/models/pista_c/locker2_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/locker_pc.py"
+  },
+  "assets/models/pista_c/locker2_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/locker_pc.py"
+  },
+  "assets/models/pista_c/m60_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/m60.py"
+  },
+  "assets/models/pista_c/m60_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/m60.py"
+  },
+  "assets/models/pista_c/manhole_frame_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/manhole_pc.py"
+  },
+  "assets/models/pista_c/manhole_frame_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/manhole_pc.py"
+  },
+  "assets/models/pista_c/manhole_grate_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/manhole_pc.py"
+  },
+  "assets/models/pista_c/manhole_grate_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/manhole_pc.py"
+  },
+  "assets/models/pista_c/manhole_lid_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/manhole_pc.py"
+  },
+  "assets/models/pista_c/manhole_lid_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/manhole_pc.py"
+  },
+  "assets/models/pista_c/pink_tank_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/pinktank_pc.py"
+  },
+  "assets/models/pista_c/pink_tank_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/pinktank_pc.py"
+  },
+  "assets/models/pista_c/pistol_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/pistol.py"
+  },
+  "assets/models/pista_c/pistol_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/pistol.py"
+  },
+  "assets/models/pista_c/radio_btnbase_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/radio_btnbase_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/radio_dialbezel_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/radio_dialbezel_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/radio_knob_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/radio_knob_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/radio_ledbezel_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/radio_ledbezel_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/radio_lever_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/radio_lever_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/radio_needle_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/radio_needle_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/radio_hw_pc.py"
+  },
+  "assets/models/pista_c/rifle_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/rifle.py"
+  },
+  "assets/models/pista_c/rifle_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/rifle.py"
+  },
+  "assets/models/pista_c/shelf_metal_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/vaultprops_pc.py"
+  },
+  "assets/models/pista_c/shelf_metal_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/vaultprops_pc.py"
+  },
+  "assets/models/pista_c/shell_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/shell.py"
+  },
+  "assets/models/pista_c/shotgun_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/shotgun.py"
+  },
+  "assets/models/pista_c/shotgun_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/shotgun.py"
+  },
+  "assets/models/pista_c/smg_case_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/smg.py"
+  },
+  "assets/models/pista_c/smg_case_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/smg.py"
+  },
+  "assets/models/pista_c/smg_mag_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/smg.py"
+  },
+  "assets/models/pista_c/smg_mag_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/smg.py"
+  },
+  "assets/models/pista_c/smg_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/smg.py"
+  },
+  "assets/models/pista_c/smg_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/smg.py"
+  },
+  "assets/models/pista_c/torch_pc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/torch.py"
+  },
+  "assets/models/pista_c/torch_pc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/torch.py"
+  },
+  "assets/models/pista_d/lift_panel_call.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_d/lift_panel.py"
+  },
+  "assets/models/pista_d/lift_panel_send.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_d/lift_panel.py"
+  },
+  "assets/models/pista_e/elevator_brace.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/rail.py"
+  },
+  "assets/models/pista_e/elevator_cage.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/cage.py"
+  },
+  "assets/models/pista_e/elevator_cage_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/cage.py"
+  },
+  "assets/models/pista_e/elevator_cw.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/misc.py"
+  },
+  "assets/models/pista_e/elevator_gate.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/gate.py"
+  },
+  "assets/models/pista_e/elevator_gate_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/gate.py"
+  },
+  "assets/models/pista_e/elevator_head.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/head.py"
+  },
+  "assets/models/pista_e/elevator_rail.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/rail.py"
+  },
+  "assets/models/pista_e/lenin_arm_l.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/lenin_drone.py"
+  },
+  "assets/models/pista_e/lenin_arm_r.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/lenin_drone.py"
+  },
+  "assets/models/pista_e/lenin_body.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/lenin_drone.py"
+  },
+  "assets/models/pista_e/lenin_head.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/lenin_drone.py"
+  },
+  "assets/models/pista_e/lenin_optic.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_e/lenin_drone.py"
+  },
+  "assets/models/pista_g/person_doc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_g/person.py"
+  },
+  "assets/models/pista_g/person_doc_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_g/person.py"
+  },
+  "assets/models/pista_g/person_sci.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_g/person.py"
+  },
+  "assets/models/pista_g/person_sci_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_g/person.py"
+  },
+  "assets/models/pista_g/person_tech.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_g/person.py"
+  },
+  "assets/models/pista_g/person_tech_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_g/person.py"
+  },
+  "assets/models/pista_g/set_doc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_g/set.py"
+  },
+  "assets/models/pista_g/set_sci.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_g/set.py"
+  },
+  "assets/models/pista_g/set_tech.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_g/set.py"
+  },
+  "assets/models/pista_h/hero_h.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/hero_h.py"
+  },
+  "assets/models/pista_h/hero_h_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/hero_h.py"
+  },
+  "assets/models/pista_h/mirror_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/mirrors.py"
+  },
+  "assets/models/pista_h/mirror_small.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/mirrors.py"
+  },
+  "assets/models/pista_h/mirror_tall.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/mirrors.py"
+  },
+  "assets/models/pista_h/mirror_wide.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/mirrors.py"
+  },
+  "assets/models/pista_i/drone2_body.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/drone2.py"
+  },
+  "assets/models/pista_i/drone2_body_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/drone2.py"
+  },
+  "assets/models/pista_i/drone_body.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/drone.py"
+  },
+  "assets/models/pista_i/drone_body_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/drone.py"
+  },
+  "assets/models/pista_i/drone_rotor.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/drone.py"
+  },
+  "assets/models/pista_i/drone_rotor_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/drone.py"
+  },
+  "assets/models/pista_i/rex_body.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/rex.py"
+  },
+  "assets/models/pista_i/rex_body_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/rex.py"
+  },
+  "assets/models/pista_i/rex_head.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/rex.py"
+  },
+  "assets/models/pista_i/rex_head_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/rex.py"
+  },
+  "assets/models/pista_i/rex_lidar.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/rex.py"
+  },
+  "assets/models/pista_i/rex_lidar_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/rex.py"
+  },
+  "assets/models/pista_i/rex_lower.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/rex.py"
+  },
+  "assets/models/pista_i/rex_lower_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/rex.py"
+  },
+  "assets/models/pista_i/rex_upper.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/rex.py"
+  },
+  "assets/models/pista_i/rex_upper_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_i/rex.py"
+  },
+  "assets/models/props/ammo_belt_box.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/board_set.py"
+  },
+  "assets/models/props/ammo_can.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pickup_set.py"
+  },
+  "assets/models/props/arcade_cabinet.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/arcade.py"
+  },
+  "assets/models/props/arcade_table.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/arcade_table.py"
+  },
+  "assets/models/props/archive_boxes_0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/archive_set.py"
+  },
+  "assets/models/props/archive_boxes_1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/archive_set.py"
+  },
+  "assets/models/props/archive_cart.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/archive_set.py"
+  },
+  "assets/models/props/archive_shelf_0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/archive_set.py"
+  },
+  "assets/models/props/archive_shelf_1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/archive_set.py"
+  },
+  "assets/models/props/archive_shelf_2.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/archive_set.py"
+  },
+  "assets/models/props/armchair_0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/armchair_1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/bar.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/barrier_post.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/manhole_cordon.py"
+  },
+  "assets/models/props/base_generator.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/base_generator.py"
+  },
+  "assets/models/props/bath_shower.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bath_fixtures.py"
+  },
+  "assets/models/props/bath_sink.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bath_fixtures.py"
+  },
+  "assets/models/props/bath_urinal.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bath_fixtures.py"
+  },
+  "assets/models/props/bath_wc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bath_fixtures.py"
+  },
+  "assets/models/props/battery_cell.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pickup_set.py"
+  },
+  "assets/models/props/bench_module.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bench.py"
+  },
+  "assets/models/props/bench_station.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_set.py"
+  },
+  "assets/models/props/billiard.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/bin_mesh.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/office_set.py"
+  },
+  "assets/models/props/bin_station.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_set.py"
+  },
+  "assets/models/props/board_frame_map.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/board_set.py"
+  },
+  "assets/models/props/board_frame_plan.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/board_set.py"
+  },
+  "assets/models/props/board_frame_poster.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/board_set.py"
+  },
+  "assets/models/props/bone.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bone.py"
+  },
+  "assets/models/props/bookshelf.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/office_set.py"
+  },
+  "assets/models/props/bucket.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/buffer_a.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/rail_set.py"
+  },
+  "assets/models/props/buffer_mine.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/rail_set.py"
+  },
+  "assets/models/props/bulkhead_door.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bulkhead_door.py"
+  },
+  "assets/models/props/bunk_a.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/dorm.py"
+  },
+  "assets/models/props/bunk_b.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/dorm.py"
+  },
+  "assets/models/props/bunker_leaf_l.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/bunker_leaf_r.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/bunker_wall.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/cabinet.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/cable_bundle.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/comms_set.py"
+  },
+  "assets/models/props/cable_cover.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cable_cover.py"
+  },
+  "assets/models/props/cable_tray.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/post_props.py"
+  },
+  "assets/models/props/cable_tray_a.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cable_tray.py"
+  },
+  "assets/models/props/cable_tray_b.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cable_tray.py"
+  },
+  "assets/models/props/cagelamp.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/camp_table.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/camp_table.py"
+  },
+  "assets/models/props/camper_bench.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/camper_lab.py"
+  },
+  "assets/models/props/camper_fridge.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/camper_lab.py"
+  },
+  "assets/models/props/camper_interior.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/camper_interior.py"
+  },
+  "assets/models/props/camper_l0_interior.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/camper_l0_interior.py"
+  },
+  "assets/models/props/cart_base_a.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cart_base.py"
+  },
+  "assets/models/props/cart_base_b.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cart_base.py"
+  },
+  "assets/models/props/case.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/cave_sign.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cave_sign.py"
+  },
+  "assets/models/props/ceil_neon.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/ceil_neon.py"
+  },
+  "assets/models/props/chair_m.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/dorm.py"
+  },
+  "assets/models/props/chair_office.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/office_set.py"
+  },
+  "assets/models/props/cipher_book.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/secret_set.py"
+  },
+  "assets/models/props/cistern.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/cloak_lockers.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cloak_lockers.py"
+  },
+  "assets/models/props/cloak_set.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cloak_set.py"
+  },
+  "assets/models/props/coat_hung_0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/coat.py"
+  },
+  "assets/models/props/coat_hung_1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/coat.py"
+  },
+  "assets/models/props/coat_hung_2.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/coat.py"
+  },
+  "assets/models/props/coat_hung_3.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/coat.py"
+  },
+  "assets/models/props/coat_stand.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/office_set.py"
+  },
+  "assets/models/props/coffee_table.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/computer.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/console_reactor.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/console.py"
+  },
+  "assets/models/props/container_a.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/container.py"
+  },
+  "assets/models/props/container_door_a.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/container_door.py"
+  },
+  "assets/models/props/container_door_b.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/container_door.py"
+  },
+  "assets/models/props/container_open_b.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/container.py"
+  },
+  "assets/models/props/control_post.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/control_post.py"
+  },
+  "assets/models/props/corridor_bay.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/corridor_bay.py"
+  },
+  "assets/models/props/cq_calendar.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cq_set.py"
+  },
+  "assets/models/props/cq_cryo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cq_set.py"
+  },
+  "assets/models/props/cq_key_cabinet.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cq_set.py"
+  },
+  "assets/models/props/cq_ledger_shelf.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cq_set.py"
+  },
+  "assets/models/props/cq_pigeonholes.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cq_set.py"
+  },
+  "assets/models/props/cq_plaque_frank.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cq_set.py"
+  },
+  "assets/models/props/cq_plaque_rur.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cq_set.py"
+  },
+  "assets/models/props/cq_plaque_wells.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cq_set.py"
+  },
+  "assets/models/props/cq_time_clock.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cq_set.py"
+  },
+  "assets/models/props/crates.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/crt_desk.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/crt_desk.py"
+  },
+  "assets/models/props/crt_monitor.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/consoles.py"
+  },
+  "assets/models/props/ctl_desk_seg.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/comms_set.py"
+  },
+  "assets/models/props/cylinders.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/departure_board.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_set.py"
+  },
+  "assets/models/props/desk_office.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/office_set.py"
+  },
+  "assets/models/props/door_frame.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/door_parts.py"
+  },
+  "assets/models/props/door_glass_frame.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/door_parts.py"
+  },
+  "assets/models/props/door_reader.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/door_parts.py"
+  },
+  "assets/models/props/drill.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/duct_segment.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/duct.py"
+  },
+  "assets/models/props/egg_nest_0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/fan_nest.py"
+  },
+  "assets/models/props/egg_nest_1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/fan_nest.py"
+  },
+  "assets/models/props/egg_nest_2.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/fan_nest.py"
+  },
+  "assets/models/props/egg_nest_3.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/fan_nest.py"
+  },
+  "assets/models/props/egg_nest_v2_0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/egg_nest_v2.py"
+  },
+  "assets/models/props/egg_nest_v2_1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/egg_nest_v2.py"
+  },
+  "assets/models/props/egg_nest_v2_2.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/egg_nest_v2.py"
+  },
+  "assets/models/props/egg_nest_v2_3.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/egg_nest_v2.py"
+  },
+  "assets/models/props/en_frame_h.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/en_door.py"
+  },
+  "assets/models/props/en_frame_n.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/en_door.py"
+  },
+  "assets/models/props/en_leaf_h0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/en_door.py"
+  },
+  "assets/models/props/en_leaf_h1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/en_door.py"
+  },
+  "assets/models/props/en_leaf_n0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/en_door.py"
+  },
+  "assets/models/props/en_leaf_n1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/en_door.py"
+  },
+  "assets/models/props/exit_cliff.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/exit_landscape.py"
+  },
+  "assets/models/props/exit_grass.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/exit_landscape.py"
+  },
+  "assets/models/props/exit_mesa_a.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/exit_landscape.py"
+  },
+  "assets/models/props/exit_mesa_b.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/exit_landscape.py"
+  },
+  "assets/models/props/exit_rock_a.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/exit_landscape.py"
+  },
+  "assets/models/props/exit_rock_b.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/exit_landscape.py"
+  },
+  "assets/models/props/exit_rock_c.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/exit_landscape.py"
+  },
+  "assets/models/props/exit_shrub_a.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/exit_landscape.py"
+  },
+  "assets/models/props/exit_shrub_b.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/exit_landscape.py"
+  },
+  "assets/models/props/extinguisher.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_set.py"
+  },
+  "assets/models/props/fan.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/fan_giant.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/fan_nest.py"
+  },
+  "assets/models/props/filing_cabinet.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/office_set.py"
+  },
+  "assets/models/props/filter_can.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pickup_set.py"
+  },
+  "assets/models/props/first_aid_box.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/first_aid_box.py"
+  },
+  "assets/models/props/flame_strip.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/board_set.py"
+  },
+  "assets/models/props/floor_lamp.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/fridge_ind.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/dorm.py"
+  },
+  "assets/models/props/fuel_can.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/fuel_can.py"
+  },
+  "assets/models/props/gas_cart.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/gas_cart.py"
+  },
+  "assets/models/props/generator.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/glass_door_frame.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/glass_door.py"
+  },
+  "assets/models/props/glass_door_leaf.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/glass_door.py"
+  },
+  "assets/models/props/hazard_sign.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/manhole_cordon.py"
+  },
+  "assets/models/props/heli.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/heli.py"
+  },
+  "assets/models/props/hut.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hut.py"
+  },
+  "assets/models/props/jackhammer.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/jerrycan.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/jukebox.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/jukebox.py"
+  },
+  "assets/models/props/key_dc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/key_set.py"
+  },
+  "assets/models/props/key_lab.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/key_set.py"
+  },
+  "assets/models/props/key_ls.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/key_set.py"
+  },
+  "assets/models/props/key_mine.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/key_set.py"
+  },
+  "assets/models/props/key_office.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/key_set.py"
+  },
+  "assets/models/props/key_reactor.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/key_set.py"
+  },
+  "assets/models/props/kit_headset.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/comms_set.py"
+  },
+  "assets/models/props/kit_keyboard.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/consoles.py"
+  },
+  "assets/models/props/kit_mug.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/comms_set.py"
+  },
+  "assets/models/props/kit_papers.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/comms_set.py"
+  },
+  "assets/models/props/kit_phone.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/comms_set.py"
+  },
+  "assets/models/props/kitchen_line.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/dorm.py"
+  },
+  "assets/models/props/lab2_extras.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/lab2_extras.py"
+  },
+  "assets/models/props/lab2_hood.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/lab2_furniture.py"
+  },
+  "assets/models/props/lab2_island.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/lab2_furniture.py"
+  },
+  "assets/models/props/lab2_window.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/lab2_window.py"
+  },
+  "assets/models/props/lab_cage.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cage.py"
+  },
+  "assets/models/props/lab_desk2.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/lab_desk2.py"
+  },
+  "assets/models/props/lab_lockers.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/lab_lockers.py"
+  },
+  "assets/models/props/lab_shelf_equip.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/lab_shelf_equip.py"
+  },
+  "assets/models/props/ladder.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/led_tripod_m.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/camp_gear.py"
+  },
+  "assets/models/props/led_tube.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_a/led_tube.py"
+  },
+  "assets/models/props/ledlamp.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/lift_cable.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/fit_set.py"
+  },
+  "assets/models/props/light_bar.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/board_set.py"
+  },
+  "assets/models/props/locker2.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/dorm.py"
+  },
+  "assets/models/props/loco_detail.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/loco_detail.py"
+  },
+  "assets/models/props/loco_tem.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/loco_tem.py"
+  },
+  "assets/models/props/manhole.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/manhole.py"
+  },
+  "assets/models/props/mess_table.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/dorm.py"
+  },
+  "assets/models/props/microscope.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/mine_frame_steel.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/mine_frames.py"
+  },
+  "assets/models/props/mine_frame_timber.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/mine_frames.py"
+  },
+  "assets/models/props/mine_timber.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/mine_timbers.py"
+  },
+  "assets/models/props/neon_fixture.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/neon_fixture.py"
+  },
+  "assets/models/props/nest_cocoon.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/nest_eggs.py"
+  },
+  "assets/models/props/nest_cocoon_burnt.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/nest_eggs.py"
+  },
+  "assets/models/props/nest_cocoon_shell.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/nest_eggs.py"
+  },
+  "assets/models/props/nest_egg_a.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/nest_eggs.py"
+  },
+  "assets/models/props/nest_egg_b.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/nest_eggs.py"
+  },
+  "assets/models/props/nest_egg_burnt.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/nest_eggs.py"
+  },
+  "assets/models/props/nest_egg_shell.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/nest_eggs.py"
+  },
+  "assets/models/props/nest_hanger.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/nest_hanger.py"
+  },
+  "assets/models/props/office_safe.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/office_safe.py"
+  },
+  "assets/models/props/oildrum_blue.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/oildrum_green.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/oildrum_grey.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/oildrum_red.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/ore_cart.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/pipe.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/pipe_manifold.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pipe_manifold.py"
+  },
+  "assets/models/props/pipe_run_a.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cable_tray.py"
+  },
+  "assets/models/props/pipe_run_b.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cable_tray.py"
+  },
+  "assets/models/props/planks.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/plant_dry.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/office_set.py"
+  },
+  "assets/models/props/plaque_flame.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/board_set.py"
+  },
+  "assets/models/props/plaque_lab.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/board_set.py"
+  },
+  "assets/models/props/plasmacell.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/plasmacell_broken.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/post_lamp.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/post_lever.py"
+  },
+  "assets/models/props/post_lever.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/post_lever.py"
+  },
+  "assets/models/props/poster_frame.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/poster_set.py"
+  },
+  "assets/models/props/poster_tape.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/poster_set.py"
+  },
+  "assets/models/props/rack_server_0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/rack.py"
+  },
+  "assets/models/props/rack_server_1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/rack.py"
+  },
+  "assets/models/props/rack_server_2.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/rack.py"
+  },
+  "assets/models/props/radio.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/radio.py"
+  },
+  "assets/models/props/radio_cap.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/board_set.py"
+  },
+  "assets/models/props/radio_dome.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/board_set.py"
+  },
+  "assets/models/props/radio_lens.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/board_set.py"
+  },
+  "assets/models/props/rail_seg.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/rail_seg.py"
+  },
+  "assets/models/props/reactor_breaker.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_controls.py"
+  },
+  "assets/models/props/reactor_breaker_lever.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_controls.py"
+  },
+  "assets/models/props/reactor_console_front.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_controls.py"
+  },
+  "assets/models/props/reactor_core.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_parts.py"
+  },
+  "assets/models/props/reactor_door_frame.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_door.py"
+  },
+  "assets/models/props/reactor_door_leaf.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_door.py"
+  },
+  "assets/models/props/reactor_heart.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/shell_set.py"
+  },
+  "assets/models/props/reactor_pipe.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_parts.py"
+  },
+  "assets/models/props/reactor_pipe_rust.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_parts.py"
+  },
+  "assets/models/props/reactor_silo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_parts.py"
+  },
+  "assets/models/props/reactor_status_screen.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_controls.py"
+  },
+  "assets/models/props/reactor_valve.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_controls.py"
+  },
+  "assets/models/props/reactor_valve_wheel.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/reactor_controls.py"
+  },
+  "assets/models/props/recorder.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/recorder.py"
+  },
+  "assets/models/props/rock_fissure.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/rock_fissure.py"
+  },
+  "assets/models/props/rockblock_0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/rockblock_1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/rockblock_2.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/rockblock_3.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/rockblock_4.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/rockblock_5.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/rockblock_6.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/rockblock_7.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/rockblock_8.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/rockblock_9.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/ropecoil.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/safety_post.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/camp_gear.py"
+  },
+  "assets/models/props/seal_plate.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/secret_set.py"
+  },
+  "assets/models/props/self_service.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/dorm.py"
+  },
+  "assets/models/props/shed.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/shelfpc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/shell_floor.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/shell_set.py"
+  },
+  "assets/models/props/shell_hall.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/shell_set.py"
+  },
+  "assets/models/props/shell_wall.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/shell_set.py"
+  },
+  "assets/models/props/shells_box.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pickup_set.py"
+  },
+  "assets/models/props/shovel.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/shower.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bath.py"
+  },
+  "assets/models/props/sign_board.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/sign_danger.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/sign_exit.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/sign_noentry.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/sign_ppe.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/sign_warn.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/signal_post.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/signal_post.py"
+  },
+  "assets/models/props/silo_panel.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/sink_mirror.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bath.py"
+  },
+  "assets/models/props/sledge.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/smoke_grenade.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/radio.py"
+  },
+  "assets/models/props/sofa3_0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/sofa3_1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/stall_divider.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/stall_divider.py"
+  },
+  "assets/models/props/stall_door.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/stall_door.py"
+  },
+  "assets/models/props/station_pillar.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_pillar.py"
+  },
+  "assets/models/props/steel_railing.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/vents_stairs.py"
+  },
+  "assets/models/props/steel_stair.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/vents_stairs.py"
+  },
+  "assets/models/props/stool_0.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/stool_1.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/stool_2.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/stor_crates.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_storage.py"
+  },
+  "assets/models/props/stor_med.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_storage.py"
+  },
+  "assets/models/props/stor_pallet.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_storage.py"
+  },
+  "assets/models/props/stor_reels.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_storage.py"
+  },
+  "assets/models/props/stor_shelf.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_storage.py"
+  },
+  "assets/models/props/switch_cabinet.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/switch_cabinet.py"
+  },
+  "assets/models/props/switchboard.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/switchboard.py"
+  },
+  "assets/models/props/swivel_chair.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/comms_set.py"
+  },
+  "assets/models/props/swivel_chair_worn.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/post_props.py"
+  },
+  "assets/models/props/tape_cabinet.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/tape_cabinet.py"
+  },
+  "assets/models/props/tent_khaki.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/tent_olive.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/terrarium.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/terrarium.py"
+  },
+  "assets/models/props/ticket_machine.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_set.py"
+  },
+  "assets/models/props/toilet.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bath.py"
+  },
+  "assets/models/props/token_jar.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/fit_set.py"
+  },
+  "assets/models/props/tool_hammer.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hand_tools.py"
+  },
+  "assets/models/props/tool_pliers.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hand_tools.py"
+  },
+  "assets/models/props/tool_saw.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hand_tools.py"
+  },
+  "assets/models/props/tool_screwdriver.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hand_tools.py"
+  },
+  "assets/models/props/tool_wrench.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hand_tools.py"
+  },
+  "assets/models/props/toxic_pool.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/egg_nest_v2.py"
+  },
+  "assets/models/props/track_module.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/track_module.py"
+  },
+  "assets/models/props/traffic_cone.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/manhole_cordon.py"
+  },
+  "assets/models/props/trailer_bench.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/trailer_bench.py"
+  },
+  "assets/models/props/trailer_echo.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/trailer_bench.py"
+  },
+  "assets/models/props/trailer_shelf.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/trailer_shelf.py"
+  },
+  "assets/models/props/train_body.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/train_body.py"
+  },
+  "assets/models/props/train_dash.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/train_dash.py"
+  },
+  "assets/models/props/trolley.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/turbine_case.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/turbine_rotor.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/turnout.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/rail_set.py"
+  },
+  "assets/models/props/tv_cart.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/furniture.py"
+  },
+  "assets/models/props/ultrasound.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/uv_torch.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/secret_set.py"
+  },
+  "assets/models/props/vault_niche.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/vault_parts.py"
+  },
+  "assets/models/props/vault_tomb.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/vault_parts.py"
+  },
+  "assets/models/props/vending_blue.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/vending.py"
+  },
+  "assets/models/props/vending_green.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/vending.py"
+  },
+  "assets/models/props/vending_orange.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/vending.py"
+  },
+  "assets/models/props/vent_grille.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/secret_set.py"
+  },
+  "assets/models/props/vent_grille_loose.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/vents_stairs.py"
+  },
+  "assets/models/props/vise.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/hand_tools.py"
+  },
+  "assets/models/props/wagon.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/wall_cab_small.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/wall_gear.py"
+  },
+  "assets/models/props/wall_cab_tall.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/wall_gear.py"
+  },
+  "assets/models/props/wall_clock.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/station_set.py"
+  },
+  "assets/models/props/wall_frame.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/comms_set.py"
+  },
+  "assets/models/props/wall_monitor.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_h/consoles.py"
+  },
+  "assets/models/props/wall_monitor_bank.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/wall_gear.py"
+  },
+  "assets/models/props/wall_monitor_spider.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/terrarium.py"
+  },
+  "assets/models/props/wall_neon.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/wall_neon.py"
+  },
+  "assets/models/props/wall_vent_closed.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/vents_stairs.py"
+  },
+  "assets/models/props/wall_vent_open.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/vents_stairs.py"
+  },
+  "assets/models/props/wallet.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pickup_set.py"
+  },
+  "assets/models/props/water_cooler.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/office_set.py"
+  },
+  "assets/models/props/web_corner.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/webs.py"
+  },
+  "assets/models/props/web_net.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/webs.py"
+  },
+  "assets/models/props/web_orb.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/webs.py"
+  },
+  "assets/models/props/web_strands.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/webs.py"
+  },
+  "assets/models/props/whiteboard.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/office_set.py"
+  },
+  "assets/models/props/window_frame.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/comms_set.py"
+  },
+  "assets/models/props/woodcart.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/props.py"
+  },
+  "assets/models/props/workbench_long.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/workbench_long.py"
+  },
+  "assets/models/signs/gallery_signs.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/gallery_signs.py"
+  },
+  "assets/models/vehicles/cab_ambulance.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cabs.py"
+  },
+  "assets/models/vehicles/cab_truck.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cabs.py"
+  },
+  "assets/models/vehicles/cab_van.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/cabs.py"
+  },
+  "assets/models/vehicles/camper_mdsc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/camper.py"
+  },
+  "assets/models/vehicles/container_campioni.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/trailer_mdsc.py"
+  },
+  "assets/models/vehicles/container_rimorchio.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/trailer_mdsc.py"
+  },
+  "assets/models/vehicles/suv_mdsc.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/suv.py"
+  },
+  "assets/models/vehicles/wheel_mdsc_rail.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/wheels_mdsc.py"
+  },
+  "assets/models/vehicles/wheel_mdsc_road.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/wheels_mdsc.py"
+  },
+  "assets/props/Bag.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "assets/props/Bucket_Metal.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "assets/props/Bucket_Wooden_1.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "assets/props/Chain_Coil.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "assets/props/Pickaxe_Bronze.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "assets/props/Pouch_Large.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "assets/props/Rope_1.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "assets/props/Shelf_Simple.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "assets/props/Stool.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "assets/props/Table_Large.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "assets/props/Torch_Metal.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "assets/props/Workbench.gltf": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/pista_c/props.py"
+  },
+  "tools/blender/src/bat.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/bat.py"
+  },
+  "assets/models/props/flipper.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/flipper.py"
+  },
+  "assets/models/props/junction_datacenter.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/junction_door.py"
+  },
+  "assets/models/props/junction_frame.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/junction_door.py"
+  },
+  "assets/models/props/junction_station.glb": {
+   "esito": "NOSTRO",
+   "orfano": false,
+   "script": "tools/blender/junction_door.py"
+  }
+ },
+ "nota": "registro origine modelli (voce 159), generato da tools/censimento_modelli.py --registry; il selftest fallisce se un modello non e' qui o non e' NOSTRO"
+}

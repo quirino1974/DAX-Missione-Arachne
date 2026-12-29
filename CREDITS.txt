@@ -1,0 +1,40 @@
+DAX: Missione Arachne - Credits and licences
+Author: Quirino Scaramastra - www.mdsc.it
+A free game. No ads, no purchases.
+The full licence texts of third-party components are in THIRD-PARTY-LICENSES.txt.
+
+== THIS GAME ==
+Story, characters, levels, 3D models (made in Blender), procedural textures, music and sound effects were made for this game. Characters, places, brands and companies shown in it are invented.
+
+== ENGINE ==
+Godot Engine 4.8, Copyright (c) 2014-present Godot Engine contributors, Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur. MIT License (full text in THIRD-PARTY-LICENSES.txt).
+Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved.
+This software is based in part on the work of the Independent JPEG Group.
+The libraries inside the engine are listed below with their notices and licence texts in THIRD-PARTY-LICENSES.txt.
+
+== ANDROID LIBRARIES ==
+AndroidX libraries and Android support resources, Copyright (C) The Android Open Source Project. Apache License 2.0.
+Kotlin standard library and kotlinx.coroutines, Copyright JetBrains s.r.o. and Kotlin Programming Language contributors. Apache License 2.0.
+JetBrains and IntelliJ annotations, Copyright JetBrains s.r.o. Apache License 2.0.
+JSpecify annotations, Copyright The JSpecify Authors. Apache License 2.0.
+Guava ListenableFuture, Copyright (C) The Guava Authors. Apache License 2.0.
+libc++, part of the LLVM Project. Apache License 2.0 with LLVM Exceptions (text in THIRD-PARTY-LICENSES.txt).
+
+== WINDOWS INSTALLER ==
+The Windows setup program is built with NSIS (Nullsoft Scriptable Install System), Copyright (C) 1999-2025 Nullsoft and Contributors. zlib/libpng license (zlib compression only; the installer stub is used unmodified). nsis.sourceforge.io
+
+== FONTS ==
+Saira Stencil One, Copyright 2019 The Saira Stencil Project Authors (github.com/Omnibus-Type/Saira). SIL Open Font License 1.1.
+Liberation Sans Bold, Digitized data copyright (c) 2010 Google Corporation, Copyright (c) 2012 Red Hat, Inc., with Reserved Font Name Liberation. SIL Open Font License 1.1.
+The OFL text is in assets/fonts/OFL.txt.
+
+== VOICES ==
+Speech was generated offline with Piper voice models (rhasspy/piper-voices): joe (CC0), john and kristin (public domain, LibriVox recordings).
+Russian lines: ru_RU dmitri (CC0), fine-tuned from a base voice trained on the "Hi-Fi Multi-Speaker English TTS Dataset" by E. Bakhturina, V. Lavrukhin, B. Ginsburg and Y. Zhang (2021), openslr.org/109, licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0). The data was used for training; the voice was then fine-tuned on Russian speech.
+The Piper program is not part of the game.
+
+== IMAGES ==
+Title art, emblem, app icon, game over, victory and intro pictures, loading background, posters, signs, vending machine fronts and stencil sheets use Google Gemini images as a base and then adjusted for the game. Google does not claim ownership of generated content.
+
+== QUOTATIONS ==
+Mary Shelley, Frankenstein (1818). H. G. Wells, The War of the Worlds (1898). Public domain.
